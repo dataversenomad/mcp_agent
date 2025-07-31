@@ -1,0 +1,17 @@
+/.cursor
+/.env
+/.venv
+/.vscode
+/client_1.py
+/data
+/datascience
+/heattek_chatbot_frontend
+/llm-engineers-book
+/mcp-file-server
+/mcp.json
+/prompts
+/repo_cloned
+/server.py
+/server_1.py
+/test.py
+/__pycache__
